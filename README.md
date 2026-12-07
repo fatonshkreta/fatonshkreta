@@ -1,16 +1,35 @@
-## Hi there 👋
+# AI Prompt Engineer
 
-<!--
-**fatonshkreta/fatonshkreta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Focused on prompt engineering, context engineering,
+LLM evaluation and intelligent workflow automation.
 
-Here are some ideas to get you started:
+## Areas of Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Prompt Engineering & Optimisation
+- Context Engineering
+- Large Language Models (LLMs)
+- AI Agents & Workflow Orchestration
+- Structured Outputs & Validation
+- AI Evaluation & Benchmarking
+
+## Technical Background
+
+Software Engineering · Python · SQL · API Integration
+· Data Analytics · Business Process Automation
+
+## Current Portfolio Development
+
+- **Prompt Engineering Lab**
+  Experimental prompt design, optimisation and testing.
+
+- **LLM Evaluation Framework**
+  Comparative model evaluation and performance benchmarking.
+
+- **AI Workflow Orchestrator**
+  Structured AI workflows and human-in-the-loop validation.
+
+## Professional Approach
+
+Building practical, reliable and measurable AI solutions
+through systematic experimentation, structured methodologies
+and continuous evaluation.
